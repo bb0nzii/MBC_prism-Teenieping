@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/MBC_prism-Teenieping/static/css/main.6e0aabfa.css",
+    "main.js": "/MBC_prism-Teenieping/static/js/main.071f300e.js",
+    "static/media/hero.jpg": "/MBC_prism-Teenieping/static/media/hero.0bcc00939f8e756a2728.jpg",
+    "index.html": "/MBC_prism-Teenieping/index.html",
+    "main.6e0aabfa.css.map": "/MBC_prism-Teenieping/static/css/main.6e0aabfa.css.map",
+    "main.071f300e.js.map": "/MBC_prism-Teenieping/static/js/main.071f300e.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.6e0aabfa.css",
+    "static/js/main.071f300e.js"
+  ]
+}
